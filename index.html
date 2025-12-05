@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Object Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>🤝 Object Tracker</h1>
+        <p>Record objects given to and returned by a friend (Serverless)</p>
+    </header>
+
+    <main>
+        <section class="input-form">
+            <h2>Record Item Given</h2>
+            <form id="record-given-form">
+                <label for="object-name">Object Name:</label>
+                <input type="text" id="object-name" required>
+
+                <label for="friend-name">Friend's Name:</label>
+                <input type="text" id="friend-name" required>
+
+                <button type="submit">Record Item Given</button>
+            </form>
+        </section>
+
+        <hr>
+
+        <section class="transaction-list">
+            <h2>Current Transactions</h2>
+            <div id="transactions-container">
+                <p id="no-items-message">No items recorded yet.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Serverless App</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
